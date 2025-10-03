@@ -1,0 +1,271 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|c:\\users\\player yt\\documents\\pt\\webapplication1\\webapplication1\\controllers\\pruebatecnicacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\pruebatecnicacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|c:\\users\\player yt\\documents\\pt\\webapplication1\\webapplication1\\views\\pruebatecnica\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\views\\pruebatecnica\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|c:\\users\\player yt\\documents\\pt\\webapplication1\\webapplication1\\models\\productocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\productocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|c:\\users\\player yt\\documents\\pt\\webapplication1\\webapplication1\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|c:\\users\\player yt\\documents\\pt\\webapplication1\\webapplication1\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|c:\\users\\player yt\\documents\\pt\\webapplication1\\webapplication1\\modelodao\\productodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\modelodao\\productodao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|c:\\users\\player yt\\documents\\pt\\webapplication1\\webapplication1\\modelodao\\productocategoriadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\modelodao\\productocategoriadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|c:\\users\\player yt\\documents\\pt\\webapplication1\\webapplication1\\modelodao\\categoriadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\modelodao\\categoriadao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|c:\\users\\player yt\\documents\\pt\\webapplication1\\webapplication1\\modelodao\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\modelodao\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|c:\\users\\player yt\\documents\\pt\\webapplication1\\webapplication1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|c:\\users\\player yt\\documents\\pt\\webapplication1\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25FF1D00-82C7-4E20-9C1E-455DCF4CCB31}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 20,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:10:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:14:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:15:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:62:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:63:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:64:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:127:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductoDAO.cs",
+              "DocumentMoniker": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\ModeloDAO\\ProductoDAO.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\ModeloDAO\\ProductoDAO.cs",
+              "ToolTip": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\ModeloDAO\\ProductoDAO.cs",
+              "RelativeToolTip": "WebApplication1\\ModeloDAO\\ProductoDAO.cs",
+              "ViewState": "AgIAANwAAAAAAAAAAAAwwPsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:42:33.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Models\\Categoria.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAYAAADAZWZmZmYqwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:56:30.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Models\\Producto.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:43:50.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductoCategoria.cs",
+              "DocumentMoniker": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Models\\ProductoCategoria.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\ProductoCategoria.cs",
+              "ToolTip": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Models\\ProductoCategoria.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\ProductoCategoria.cs",
+              "ViewState": "AgIAAAgAAACAzMzMzMwmwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:56:42.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Views\\PruebaTecnica\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Views\\PruebaTecnica\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Views\\PruebaTecnica\\Index.cshtml",
+              "RelativeToolTip": "WebApplication1\\Views\\PruebaTecnica\\Index.cshtml",
+              "ViewState": "AgIAAGgCAAAAAAAAAAAmwIgCAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-03T08:57:53.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PruebaTecnicaController.cs",
+              "DocumentMoniker": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Controllers\\PruebaTecnicaController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\PruebaTecnicaController.cs",
+              "ToolTip": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Controllers\\PruebaTecnicaController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\PruebaTecnicaController.cs",
+              "ViewState": "AgIAAF4BAAAAAAAAAAAowGwBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T08:37:12.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductoCategoriaDAO.cs",
+              "DocumentMoniker": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\ModeloDAO\\ProductoCategoriaDAO.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\ModeloDAO\\ProductoCategoriaDAO.cs",
+              "ToolTip": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\ModeloDAO\\ProductoCategoriaDAO.cs",
+              "RelativeToolTip": "WebApplication1\\ModeloDAO\\ProductoCategoriaDAO.cs",
+              "ViewState": "AgIAALAAAAAAAAAAAAAowM4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:42:50.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CategoriaDAO.cs",
+              "DocumentMoniker": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\ModeloDAO\\CategoriaDAO.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\ModeloDAO\\CategoriaDAO.cs",
+              "ToolTip": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\ModeloDAO\\CategoriaDAO.cs",
+              "RelativeToolTip": "WebApplication1\\ModeloDAO\\CategoriaDAO.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAwwM0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:42:41.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\ModeloDAO\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\ModeloDAO\\ConexionDB.cs",
+              "ToolTip": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\ModeloDAO\\ConexionDB.cs",
+              "RelativeToolTip": "WebApplication1\\ModeloDAO\\ConexionDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T07:42:25.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Web.config",
+              "RelativeDocumentMoniker": "WebApplication1\\Web.config",
+              "ToolTip": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\Web.config",
+              "RelativeToolTip": "WebApplication1\\Web.config",
+              "ViewState": "AgIAAD0AAAAAMjMzMzMbwBgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-03T09:25:50.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\appsettings.json",
+              "ToolTip": "C:\\Users\\PLAYER YT\\Documents\\PT\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "WebApplication1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-03T09:03:35.418Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
